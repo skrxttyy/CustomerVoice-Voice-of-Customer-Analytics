@@ -1,0 +1,77 @@
+{
+  "dataset": "invented English customer messages",
+  "products": {
+    "desktop": {
+      "input_messages": 9,
+      "unique_nonempty_messages": 9,
+      "clusters": [
+        {
+          "cluster": 0,
+          "top_terms": [
+            "reset",
+            "login",
+            "password",
+            "email",
+            "password reset"
+          ],
+          "unique_messages": 3,
+          "message_ids": [
+            "3",
+            "4",
+            "5"
+          ],
+          "representative": {
+            "text": "login password reset email missing",
+            "ids": [
+              "3"
+            ]
+          }
+        },
+        {
+          "cluster": 1,
+          "top_terms": [
+            "search",
+            "filters",
+            "filters disappear",
+            "disappear",
+            "search filters"
+          ],
+          "unique_messages": 3,
+          "message_ids": [
+            "6",
+            "7",
+            "8"
+          ],
+          "representative": {
+            "text": "search filters disappear restart",
+            "ids": [
+              "8"
+            ]
+          }
+        },
+        {
+          "cluster": 2,
+          "top_terms": [
+            "charged",
+            "invoice",
+            "payment",
+            "charged twice",
+            "twice"
+          ],
+          "unique_messages": 3,
+          "message_ids": [
+            "0",
+            "1",
+            "2"
+          ],
+          "representative": {
+            "text": "payment charged twice invoice billing",
+            "ids": [
+              "0"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

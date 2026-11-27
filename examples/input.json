@@ -1,0 +1,51 @@
+{
+  "dataset": "invented English customer messages",
+  "n_clusters": 3,
+  "messages": [
+    {
+      "id": "0",
+      "product": "desktop",
+      "text": "payment charged twice invoice billing"
+    },
+    {
+      "id": "1",
+      "product": "desktop",
+      "text": "billing payment charged duplicate invoice"
+    },
+    {
+      "id": "2",
+      "product": "desktop",
+      "text": "invoice charged twice payment"
+    },
+    {
+      "id": "3",
+      "product": "desktop",
+      "text": "login password reset email missing"
+    },
+    {
+      "id": "4",
+      "product": "desktop",
+      "text": "password reset login email fails"
+    },
+    {
+      "id": "5",
+      "product": "desktop",
+      "text": "login reset password email delayed"
+    },
+    {
+      "id": "6",
+      "product": "desktop",
+      "text": "search saved filters disappear"
+    },
+    {
+      "id": "7",
+      "product": "desktop",
+      "text": "saved search filters lost restart"
+    },
+    {
+      "id": "8",
+      "product": "desktop",
+      "text": "search filters disappear restart"
+    }
+  ]
+}
